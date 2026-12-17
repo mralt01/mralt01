@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+  <title id="title">Mohamed Amine — Software Engineering Student</title>
+  <desc id="desc">Minimal navy banner with an abstract code symbol and teal accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101a2d"/><stop offset="1" stop-color="#071019"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#b3c7df" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="310" rx="20" fill="url(#bg)"/>
+  <rect x="830" width="370" height="310" fill="url(#grid)"/>
+  <rect x="56" y="46" width="44" height="4" rx="2" fill="#39d5b5"/>
+  <text x="56" y="87" font-family="Arial, sans-serif" font-size="17" letter-spacing="3" fill="#89cdbd">SOFTWARE ENGINEERING STUDENT</text>
+  <text x="53" y="164" font-family="Arial, sans-serif" font-weight="700" font-size="65" fill="#f0f6fc">Mohamed Amine</text>
+  <text x="56" y="210" font-family="Arial, sans-serif" font-size="23" fill="#b1bfd2">Web development · UI/UX · Artificial intelligence</text>
+  <text x="56" y="266" font-family="monospace" font-size="17" fill="#7f96ae">@mralt01  /  Fes, Morocco</text>
+  <rect x="901" y="73" width="222" height="164" rx="20" fill="#142638" stroke="#315868" stroke-width="2"/>
+  <path d="M965 120l-36 35 36 35m93-70 36 35-36 35m-27-88-39 107" stroke="#39d5b5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
